@@ -24,16 +24,8 @@ recursos do Kubernetes.
 
 | Módulo | Assunto |
 |---|---|
-| 01 | Introdução |
-| 02 | Arquitetura Kubernetes |
-| 03 | Instalação e Configuração |
-| 04 | Pods |
-| 05 | ReplicaSets e Deployments |
-| 06 | Services |
-| 07 | Namespaces |
-| 08 | ConfigMaps e Secrets |
-| 09 | Volumes |
-| 10 | Scheduling |
+| 01 | Entendendo o que são containers e o Kubernetes. |
+| 02 | Descomplicando os Pods e Limites de Recursos. |
 
 ---
 
