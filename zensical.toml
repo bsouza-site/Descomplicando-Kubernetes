@@ -8,7 +8,7 @@ copyright = "Descomplicando Kubernetes | Bruno"
 nav = [
     "index.md",
 
-    { "01. Entendendo o que são containers e o Kubernetes." = "01-introducao/index.md" }
+    { "01. Entendendo o que são containers e o Kubernetes." = "01. introducao/index.md" }
 ]
 
 extra_css = [
