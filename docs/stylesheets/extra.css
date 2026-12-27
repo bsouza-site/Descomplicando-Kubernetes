@@ -1,0 +1,128 @@
+
+/* =====================================
+   DESCOMPLICANDO KUBERNETES
+   KUBERNETES DARK PRO
+   ===================================== */
+
+/* Paleta principal */
+
+[data-md-color-scheme="slate"] {
+    --md-hue: 215;
+
+    --md-default-bg-color: #0b1220;
+    --md-default-bg-color--light: #111c2e;
+    --md-default-bg-color--lighter: #16243a;
+
+    --md-primary-fg-color: #101c30;
+    --md-accent-fg-color: #22d3ee;
+
+    --md-typeset-color: #dce7f5;
+    --md-typeset-a-color: #38bdf8;
+}
+
+/* Cabeçalho */
+
+.md-header {
+    background: #101c30;
+    border-bottom: 1px solid #24344b;
+    box-shadow: none;
+}
+
+/* Menu lateral */
+
+.md-sidebar {
+    background: #0b1220;
+}
+
+.md-nav__link {
+    font-size: 0.85rem;
+    transition: color .2s ease;
+}
+
+.md-nav__link:hover,
+.md-nav__link--active {
+    color: #22d3ee !important;
+}
+
+/* Títulos */
+
+.md-typeset h1 {
+    color: #f1f5f9;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.md-typeset h2 {
+    color: #67e8f9;
+    font-weight: 650;
+    border-bottom: 1px solid #24344b;
+    padding-bottom: 8px;
+}
+
+.md-typeset h3 {
+    color: #c4e7f5;
+}
+
+/* Links */
+
+.md-typeset a:hover {
+    color: #22d3ee;
+}
+
+/* Blocos de código */
+
+.md-typeset pre {
+    border: 1px solid #26374e;
+    border-radius: 12px;
+    background: #070e19;
+    box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+
+/* Código em linha */
+
+.md-typeset :not(pre) > code {
+    background: #17283d;
+    color: #67e8f9;
+    border: 1px solid #263b52;
+    border-radius: 5px;
+}
+
+/* Tabelas */
+
+.md-typeset table:not([class]) {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #26374e;
+}
+
+.md-typeset table:not([class]) th {
+    background: #17283d;
+    color: #67e8f9;
+}
+
+/* Admonitions */
+
+.md-typeset .admonition {
+    border-radius: 10px;
+    border: 1px solid #26374e;
+}
+
+/* Pesquisa */
+
+.md-search__form {
+    border-radius: 10px;
+}
+
+/* Rodapé */
+
+.md-footer {
+    background: #080e19;
+    border-top: 1px solid #24344b;
+}
+
+/* Seleção de texto */
+
+::selection {
+    background: #0891b2;
+    color: #ffffff;
+}
