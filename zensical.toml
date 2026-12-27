@@ -1,0 +1,35 @@
+[project]
+site_name = "Descomplicando Kubernetes"
+site_description = "Documentação e estudos do curso Descomplicando Kubernetes"
+site_author = "Bruno"
+site_url = "https://bsouza-site.github.io/Descomplicando-Kubernetes/"
+copyright = "Descomplicando Kubernetes | Bruno"
+
+nav = [
+    "index.md",
+
+    { "01. Entendendo o que são containers e o Kubernetes." = "01-introducao/index.md" }
+]
+
+extra_css = [
+    "stylesheets/extra.css"
+]
+
+[project.theme]
+variant = "modern"
+language = "pt-BR"
+
+features = [
+    "navigation.sections",
+    "navigation.expand",
+    "navigation.path",
+    "navigation.top",
+    "content.code.copy",
+    "search.suggest",
+    "search.highlight"
+]
+
+[project.theme.palette]
+scheme = "slate"
+primary = "cyan"
+accent = "light blue"
